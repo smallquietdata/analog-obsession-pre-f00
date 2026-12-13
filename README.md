@@ -69,3 +69,4 @@ Presets live in the folder you pick in the settings panel, defaulting to the plu
 Analog Obsession Pre F00 is an independent plugin from Analog Obsession. Console brand names referenced in modeling are trademarks of their respective owners and are not affiliated with this plugin.
 
 <!-- m:e5848a4dab -->
+
